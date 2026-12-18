@@ -17,6 +17,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/PixeledFankon/CETF_Unity_Full_Screen_Editor_Extension/releases/download/v0.1.1/CETF_PocketFullScreenEditor.cs">
+    <img src="https://img.shields.io/badge/Download-v0.1.1-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Download CETF">
+  </a>
+  <a href="https://github.com/PixeledFankon/CETF_Unity_Full_Screen_Editor_Extension/releases">
+    <img src="https://img.shields.io/badge/All_Releases-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="All Releases">
+  </a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> •
   <a href="#shortcuts">Shortcuts</a> •
   <a href="#customization">Customization</a> •
